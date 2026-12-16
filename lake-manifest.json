@@ -17,7 +17,7 @@
     "type" : "git",
     "subDir" : null,
     "scope" : "",
-    "rev" : "be6d3269abe25ec27419c9ca00113a71dd045ce6",
+    "rev" : "55eb29969777776dd3b73df3582f2148e2247a11",
     "name" : "StrataPython",
     "manifestFile" : "lake-manifest.json",
     "inputRev" : "main",
